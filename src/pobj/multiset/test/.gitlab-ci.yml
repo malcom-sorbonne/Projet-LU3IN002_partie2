@@ -1,0 +1,7 @@
+TME-5:
+  script: >
+    /home/pobj/run5.sh -id TME-5 -name TME-5
+    pobj.multiset.test.HashMultiSetTest2
+  artifacts:
+    reports:
+      junit: report.xml

@@ -53,7 +53,7 @@ public class HashMultiSet<T> extends AbstractCollection<T> implements MultiSet<T
 
         int newCount = oldCount - count;
         if (newCount > 0) {
-            map.put((T) e, newCount);
+            map.put((T)e, newCount);
         } else {
             map.remove(e);
             count = oldCount;
